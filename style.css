@@ -820,6 +820,13 @@ section[id], div[id] { scroll-margin-top: 80px; }
   .proj-wide .proj-img img { height: auto; }
   .proj-wide .proj-body { padding: 32px; }
 }
+/* App screenshot variant: full width at its own ratio on phones; top-aligned on md+, background matches the screenshot */
+.proj-wide .proj-img-shot { aspect-ratio: auto; background: #eceef1; }
+.proj-wide .proj-img-shot img { height: auto; object-fit: contain; object-position: top center; }
+@media (min-width: 768px) {
+  .proj-wide .proj-img-shot { align-items: stretch; }
+  .proj-wide .proj-img-shot img { height: 100%; }
+}
 
 /* Credentials */
 .cred { padding: 20px; display: flex; gap: 14px; align-items: flex-start; }

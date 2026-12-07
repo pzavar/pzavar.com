@@ -53,6 +53,7 @@
         <a href="#about" class="nav-link text-gray-300 hover:text-white">About</a>
         <a href="demos.html" class="nav-link text-gray-300 hover:text-white">Demos</a>
         <a href="#experience" class="nav-link text-gray-300 hover:text-white">Experience</a>
+        <a href="#projects" class="nav-link text-gray-300 hover:text-white">Projects</a>
         <a href="essays.html" class="nav-link text-gray-300 hover:text-white">Writing</a>
         <a href="content.html" class="nav-link text-gray-300 hover:text-white">Reading List</a>
         <a href="#contact"
@@ -73,6 +74,7 @@
             <a href="#about" class="text-xl text-gray-300 hover:text-white">About</a>
             <a href="demos.html" class="text-xl text-gray-300 hover:text-white">Demos</a>
             <a href="#experience" class="text-xl text-gray-300 hover:text-white">Experience</a>
+            <a href="#projects" class="text-xl text-gray-300 hover:text-white">Projects</a>
             <a href="essays.html" class="text-xl text-gray-300 hover:text-white">Writing</a>
             <a href="content.html" class="text-xl text-gray-300 hover:text-white">Reading List</a>
             <a href="#contact"
@@ -352,28 +354,54 @@
           <h2>Building outside the day job.</h2>
         </div>
 
-        <!-- Sync Doctor -->
+        <!-- Sync Doctor (featured) -->
+        <article class="card lift proj proj-wide mb-6"
+          onclick="window.open('https://ramp-sync-doctor.streamlit.app/', '_blank', 'noopener')">
+          <div class="proj-img proj-img-shot"><img loading="lazy" src="img/projects/sync-doctor/sync-doctor.jpg"
+              alt="Sync Doctor batch triage: 60 failed syncs come down to 7 fixes, each with an owner" width="900"
+              height="844"></div>
+          <div class="proj-body">
+            <p class="eyebrow">Independent project · Nov 2026 · Live app</p>
+            <h3>Sync Doctor for Ramp</h3>
+            <p>Turns a batch of failed Ramp-to-NetSuite syncs into a short list of fixes, ranked by how many failures
+              each one clears. Every fix names its owner (Ramp admin, NetSuite admin, AP, or Controller), with the cause
+              in plain language, numbered steps, and Ramp's help article. On the sample customer, 60 failed syncs come
+              down to 7 fixes, and one subsidiary mapping clears 25 of them. A pre-flight check flags next month's
+              failures before anything syncs.</p>
+            <p>Rules match known errors exactly. When no rule fits, Claude Haiku suggests the closest known cause. In
+              testing, its wrong picks scored as confidently as its right ones, so the app labels every AI pick as a
+              suggestion, never an answer.</p>
+            <div class="chips"><span class="chip">Accounting Integrations</span><span class="chip">NetSuite</span><span
+                class="chip">LLM Applications</span><span class="chip">Python</span></div>
+            <div class="flex flex-wrap gap-4 mt-auto pt-2">
+              <a href="https://ramp-sync-doctor.streamlit.app/" target="_blank" rel="noopener noreferrer"
+                class="proj-link" onclick="event.stopPropagation()">Try the live app <i
+                  class="fas fa-arrow-up-right-from-square ml-1"></i></a>
+              <a href="https://github.com/pzavar/sync-doctor" target="_blank" rel="noopener noreferrer"
+                class="proj-link" onclick="event.stopPropagation()">GitHub <i class="fab fa-github ml-1"></i></a>
+            </div>
+            <p class="faint text-sm">Not affiliated with Ramp or Oracle NetSuite. All data is synthetic.</p>
+          </div>
+        </article>
+
+        <!-- AeroWave (full write-up lives in #demo and demos.html) -->
         <article class="card p-6 md:p-8 mb-6 flex flex-col md:flex-row gap-6 md:items-start">
-          <div class="cred-icon" style="width:56px;height:56px;font-size:1.4rem"><i class="fas fa-stethoscope"></i>
+          <div class="cred-icon" style="width:56px;height:56px;font-size:1.4rem"><i class="fas fa-plane"></i>
           </div>
           <div class="flex-1">
             <div class="flex flex-wrap justify-between gap-x-6 gap-y-1">
-              <h3 class="text-xl font-bold">Sync Doctor: Ramp-to-NetSuite Sync Error Triage</h3>
-              <span class="date" style="font-family:var(--mono);font-size:.8rem;color:var(--faint)">Nov 2026</span>
+              <h3 class="text-xl font-bold">AeroWave Claims Concierge</h3>
+              <span class="date" style="font-family:var(--mono);font-size:.8rem;color:var(--faint)">Sep 2026</span>
             </div>
-            <p class="muted mt-1">Independent project · Not affiliated with Ramp or Oracle NetSuite</p>
-            <p class="mt-3" style="color:#cbd5e1">A tool that turns raw Ramp-to-NetSuite sync failures into fixes. Rules
-              match each error to a catalog of 24 known errors, each with a cause, an owner, fix steps, and Ramp's help
-              link. A batch of failures becomes a ranked list of root causes, and a pre-flight check predicts failures
-              before a sync runs. Claude Haiku only suggests a catalog match when no rule fits, and every AI match is
-              shown as a labeled suggestion.</p>
-            <div class="chips mt-4"><span class="chip">Accounting Integrations</span><span class="chip">NetSuite</span><span
-                class="chip">LLM Applications</span><span class="chip">Python</span></div>
+            <p class="muted mt-1">Recorded solution demo · Built on Salesforce</p>
+            <p class="mt-3" style="color:#cbd5e1">An AI claims agent for an airline: it verifies the customer, checks the
+              flight, pays clean claims in seconds, and sends fraud risk to a human reviewer.</p>
+            <div class="chips mt-4"><span class="chip">AI Agents</span><span class="chip">Identity Resolution</span><span
+                class="chip">Human-in-the-Loop</span></div>
             <div class="flex flex-wrap gap-4 mt-3">
-              <a href="https://ramp-sync-doctor.streamlit.app/" target="_blank" rel="noopener noreferrer"
-                class="proj-link">Try the live app <i class="fas fa-arrow-up-right-from-square ml-1"></i></a>
-              <a href="https://github.com/pzavar/sync-doctor" target="_blank" rel="noopener noreferrer"
-                class="proj-link">GitHub <i class="fab fa-github ml-1"></i></a>
+              <a href="#demo" class="proj-link">Watch the demo <i class="fas fa-play ml-1"></i></a>
+              <a href="demos.html" class="proj-link">Architecture &amp; design decisions <i
+                  class="fas fa-arrow-right ml-1"></i></a>
             </div>
           </div>
         </article>
